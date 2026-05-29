@@ -1,0 +1,1497 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agência Set92 — Proposta Estratégica | Marcos Lima</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #E8C96A;
+    --gold-pale: #F5E9C4;
+    --dark: #0D0D0D;
+    --dark2: #141414;
+    --dark3: #1C1C1C;
+    --off-white: #F5F2EC;
+    --gray: #6B6B6B;
+    --light: #E8E4DC;
+    --white: #FFFFFF;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--dark);
+    color: var(--off-white);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: rgba(13,13,13,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201,168,76,0.18);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2.5rem;
+    height: 56px;
+  }
+
+  .nav-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--gold);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 1.6rem;
+    list-style: none;
+  }
+
+  .nav-links a {
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(245,242,236,0.55);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+
+  /* ── SECTIONS ── */
+  section {
+    min-height: 100vh;
+    padding: 7rem 5vw 5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+  }
+
+  section.light-bg {
+    background: var(--off-white);
+    color: var(--dark);
+  }
+  section.dark-bg { background: var(--dark2); }
+  section.darker-bg { background: var(--dark3); }
+
+  /* ── TYPOGRAPHY ── */
+  .eyebrow {
+    font-size: 0.68rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+  }
+
+  h1.hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3rem, 7vw, 6.5rem);
+    font-weight: 900;
+    line-height: 1.0;
+    color: var(--gold);
+    letter-spacing: -0.01em;
+    margin-bottom: 0.4rem;
+  }
+
+  h2.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4.5vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 0.5rem;
+  }
+
+  .section-sub {
+    font-size: 0.95rem;
+    color: var(--gray);
+    max-width: 640px;
+    line-height: 1.65;
+    margin-bottom: 3rem;
+    font-style: italic;
+  }
+  .dark-bg .section-sub, .darker-bg .section-sub { color: rgba(245,242,236,0.5); }
+
+  .gold-rule {
+    width: 64px;
+    height: 3px;
+    background: var(--gold);
+    margin-bottom: 2rem;
+  }
+
+  /* ── HERO ── */
+  #hero {
+    background: var(--dark);
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    padding: 7rem 5vw 5rem;
+    overflow: hidden;
+  }
+
+  #hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 5px; height: 100%;
+    background: var(--gold);
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(201,168,76,0.1);
+    border: 1px solid rgba(201,168,76,0.3);
+    padding: 0.35rem 0.9rem;
+    border-radius: 2px;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-left p {
+    font-size: 1.05rem;
+    color: rgba(245,242,236,0.65);
+    max-width: 480px;
+    line-height: 1.7;
+    margin-top: 1.2rem;
+    margin-bottom: 2rem;
+  }
+
+  .hero-name {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.8rem, 3vw, 2.8rem);
+    font-weight: 700;
+    color: var(--white);
+    margin-top: 2rem;
+    margin-bottom: 0.3rem;
+  }
+
+  .hero-role {
+    font-size: 0.9rem;
+    color: rgba(245,242,236,0.45);
+    letter-spacing: 0.05em;
+  }
+
+  .hero-right {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .hero-stat-card {
+    background: var(--dark3);
+    border: 1px solid rgba(201,168,76,0.15);
+    border-left: 3px solid var(--gold);
+    padding: 1.2rem 1.5rem;
+    border-radius: 2px;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .hero-stat-card:hover { border-color: var(--gold); transform: translateX(4px); }
+
+  .hero-stat-card .num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--gold);
+  }
+  .hero-stat-card .label {
+    font-size: 0.78rem;
+    color: rgba(245,242,236,0.5);
+    margin-top: 0.2rem;
+    letter-spacing: 0.05em;
+  }
+
+  .hero-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 0.5rem;
+  }
+  .pill {
+    padding: 0.3rem 0.8rem;
+    border: 1px solid rgba(201,168,76,0.35);
+    border-radius: 100px;
+    font-size: 0.72rem;
+    color: var(--gold-light);
+    letter-spacing: 0.05em;
+  }
+
+  /* ── PILARES ── */
+  .pillar-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .pillar-card {
+    background: var(--dark3);
+    border: 1px solid rgba(201,168,76,0.18);
+    padding: 2rem 1.6rem;
+    border-radius: 2px;
+    position: relative;
+    overflow: hidden;
+    transition: border-color 0.25s, transform 0.25s;
+  }
+  .pillar-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 3px;
+    background: var(--gold);
+  }
+  .pillar-card:hover { border-color: var(--gold); transform: translateY(-4px); }
+
+  .pillar-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: rgba(201,168,76,0.18);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+
+  .pillar-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 0.25rem;
+  }
+  .pillar-sub {
+    font-size: 0.72rem;
+    color: var(--gold);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    font-style: italic;
+  }
+  .pillar-list { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+  .pillar-list li {
+    font-size: 0.85rem;
+    color: rgba(245,242,236,0.65);
+    padding-left: 1rem;
+    position: relative;
+    line-height: 1.4;
+  }
+  .pillar-list li::before {
+    content: '›';
+    position: absolute; left: 0;
+    color: var(--gold);
+    font-weight: 700;
+  }
+
+  /* ── METODOLOGIA ── */
+  .method-steps { display: flex; flex-direction: column; gap: 0; }
+
+  .method-step {
+    display: flex;
+    gap: 1.5rem;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid rgba(201,168,76,0.1);
+    align-items: flex-start;
+    transition: background 0.2s;
+  }
+  .method-step:last-child { border-bottom: none; }
+  .method-step:hover { background: rgba(201,168,76,0.03); }
+
+  .step-num {
+    flex-shrink: 0;
+    width: 44px; height: 44px;
+    background: var(--gold);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--dark);
+    margin-top: 2px;
+  }
+
+  .step-body { flex: 1; }
+  .step-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 0.3rem;
+  }
+  .light-bg .step-title { color: var(--dark); }
+  .step-desc { font-size: 0.9rem; color: rgba(245,242,236,0.6); line-height: 1.65; }
+  .light-bg .step-desc { color: var(--gray); }
+
+  /* ── ANÚNCIOS ── */
+  .ads-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  .ads-col-title {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.2rem;
+    font-weight: 600;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid rgba(201,168,76,0.2);
+  }
+
+  .camp-item {
+    margin-bottom: 1.3rem;
+    padding-bottom: 1.3rem;
+    border-bottom: 1px solid rgba(245,242,236,0.06);
+  }
+  .camp-item:last-child { border-bottom: none; }
+  .camp-item-title {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 0.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .camp-item-desc { font-size: 0.82rem; color: rgba(245,242,236,0.5); line-height: 1.55; }
+
+  .hook-item {
+    position: relative;
+    padding: 1rem 1.2rem;
+    background: rgba(201,168,76,0.05);
+    border-left: 3px solid var(--gold);
+    margin-bottom: 1rem;
+    border-radius: 0 2px 2px 0;
+    font-size: 0.9rem;
+    color: rgba(245,242,236,0.8);
+    font-style: italic;
+    line-height: 1.55;
+    transition: background 0.2s;
+  }
+  .hook-item:hover { background: rgba(201,168,76,0.1); }
+
+  /* ── CRM ── */
+  .crm-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.2rem;
+  }
+
+  .crm-card {
+    background: var(--white);
+    border-radius: 2px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+  .crm-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.12); }
+
+  .crm-card-header {
+    background: var(--gold);
+    padding: 0.7rem 1.1rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--dark);
+    font-weight: 700;
+  }
+  .crm-card-body { padding: 1rem 1.1rem; }
+  .crm-card-body p { font-size: 0.85rem; color: var(--gray); line-height: 1.6; }
+
+  /* ── CONTEÚDO ── */
+  .content-funnel {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .funnel-col {
+    background: var(--dark3);
+    border-radius: 2px;
+    overflow: hidden;
+    border: 1px solid rgba(201,168,76,0.12);
+  }
+
+  .funnel-header {
+    padding: 1rem 1.2rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    font-weight: 700;
+    border-bottom: 1px solid rgba(201,168,76,0.1);
+  }
+  .funnel-header.topo { background: rgba(201,168,76,0.12); color: var(--gold); }
+  .funnel-header.meio { background: rgba(168,134,42,0.12); color: #B8973B; }
+  .funnel-header.fundo { background: rgba(152,117,25,0.12); color: #987519; }
+
+  .funnel-item {
+    padding: 0.8rem 1.2rem;
+    border-bottom: 1px solid rgba(245,242,236,0.04);
+    font-size: 0.84rem;
+    color: rgba(245,242,236,0.7);
+    line-height: 1.4;
+    display: flex; gap: 0.5rem; align-items: flex-start;
+  }
+  .funnel-item:last-child { border-bottom: none; }
+  .funnel-item::before {
+    content: '›';
+    color: var(--gold);
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 0.05em;
+  }
+
+  /* ── SUGESTÕES DETALHADAS ── */
+  .content-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.3rem;
+  }
+
+  .content-card {
+    background: var(--white);
+    border-radius: 2px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    border-top: 3px solid var(--gold);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .content-card:hover { transform: translateY(-3px); box-shadow: 0 8px 28px rgba(0,0,0,0.12); }
+
+  .cc-format {
+    display: inline-block;
+    background: var(--gold-pale);
+    color: var(--gold);
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 700;
+    padding: 0.25rem 0.7rem;
+    margin: 1rem 1rem 0;
+    border-radius: 1px;
+  }
+  .cc-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--dark);
+    margin: 0.5rem 1rem 0.4rem;
+    line-height: 1.3;
+  }
+  .cc-hook, .cc-cta {
+    font-size: 0.82rem;
+    margin: 0 1rem;
+    padding: 0.4rem 0.6rem;
+    border-radius: 2px;
+    line-height: 1.5;
+  }
+  .cc-hook { background: #f8f6f1; color: var(--gray); margin-bottom: 0.4rem; }
+  .cc-cta { background: rgba(201,168,76,0.08); color: var(--gold); font-style: italic; margin-bottom: 1rem; }
+  .cc-cta::before { content: 'CTA: '; font-weight: 700; }
+
+  /* ── QUEBRA DE OBJEÇÕES ── */
+  .objections-intro {
+    background: rgba(201,168,76,0.06);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-left: 4px solid var(--gold);
+    padding: 1.2rem 1.5rem;
+    border-radius: 0 2px 2px 0;
+    margin-bottom: 2.5rem;
+    max-width: 700px;
+  }
+  .objections-intro p {
+    font-size: 0.92rem;
+    color: var(--off-white);
+    line-height: 1.65;
+  }
+  .objections-intro strong { color: var(--gold); }
+
+  .obj-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .obj-card {
+    background: var(--dark3);
+    border-radius: 2px;
+    overflow: hidden;
+    border: 1px solid rgba(201,168,76,0.1);
+    transition: border-color 0.25s, transform 0.25s;
+  }
+  .obj-card:hover { border-color: rgba(201,168,76,0.4); transform: translateY(-3px); }
+
+  .obj-question {
+    background: rgba(201,168,76,0.08);
+    padding: 1rem 1.3rem;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--gold-light);
+    line-height: 1.45;
+    display: flex;
+    gap: 0.7rem;
+    align-items: flex-start;
+  }
+  .obj-q-icon {
+    flex-shrink: 0;
+    width: 22px; height: 22px;
+    background: var(--gold);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.72rem;
+    font-weight: 900;
+    color: var(--dark);
+    margin-top: 1px;
+  }
+
+  .obj-answer {
+    padding: 1.1rem 1.3rem 1.3rem;
+  }
+
+  .obj-answer p {
+    font-size: 0.86rem;
+    color: rgba(245,242,236,0.72);
+    line-height: 1.7;
+    margin-bottom: 0.7rem;
+  }
+  .obj-answer p:last-child { margin-bottom: 0; }
+
+  .obj-format-badge {
+    display: inline-block;
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gold);
+    border: 1px solid rgba(201,168,76,0.3);
+    padding: 0.2rem 0.6rem;
+    border-radius: 1px;
+    margin-bottom: 0.8rem;
+    font-weight: 600;
+  }
+
+  .obj-hook-line {
+    background: rgba(201,168,76,0.07);
+    border-left: 2px solid var(--gold);
+    padding: 0.6rem 0.9rem;
+    font-size: 0.85rem;
+    font-style: italic;
+    color: var(--gold-light);
+    margin-top: 0.8rem;
+    line-height: 1.55;
+  }
+
+  .obj-cta-line {
+    margin-top: 0.6rem;
+    font-size: 0.78rem;
+    color: rgba(201,168,76,0.65);
+    font-style: italic;
+  }
+
+  /* ── CALENDÁRIO SAZONAL ── */
+  .cal-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .cal-month {
+    background: var(--white);
+    border-radius: 2px;
+    overflow: hidden;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+  }
+
+  .cal-month-header {
+    padding: 0.9rem 1.2rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--dark);
+  }
+  .cal-month-header.junho { background: var(--gold); }
+  .cal-month-header.julho { background: #B8973B; }
+  .cal-month-header.agosto { background: #987519; color: var(--off-white); }
+
+  .cal-date {
+    padding: 0.65rem 1.2rem;
+    font-size: 0.82rem;
+    color: var(--dark);
+    border-bottom: 1px solid #f0ede8;
+    line-height: 1.45;
+    display: flex;
+    gap: 0.5rem;
+    align-items: flex-start;
+  }
+  .cal-date:last-child { border-bottom: none; }
+  .cal-date .date-num {
+    flex-shrink: 0;
+    font-weight: 700;
+    color: var(--gold);
+    font-size: 0.75rem;
+    min-width: 34px;
+    margin-top: 1px;
+  }
+
+  /* ── REUNIÕES ── */
+  .meet-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.3rem;
+  }
+
+  .meet-card {
+    background: var(--dark3);
+    border: 1px solid rgba(201,168,76,0.12);
+    border-radius: 2px;
+    overflow: hidden;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .meet-card:hover { border-color: var(--gold); transform: translateY(-3px); }
+
+  .meet-top {
+    height: 4px;
+    background: var(--gold);
+  }
+
+  .meet-body { padding: 1.2rem 1.3rem; }
+
+  .meet-type {
+    font-size: 0.65rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 0.35rem;
+  }
+  .meet-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 0.25rem;
+    line-height: 1.3;
+  }
+  .meet-week {
+    font-size: 0.75rem;
+    color: rgba(245,242,236,0.35);
+    margin-bottom: 0.9rem;
+    font-style: italic;
+  }
+  .meet-items { list-style: none; display: flex; flex-direction: column; gap: 0.35rem; }
+  .meet-items li {
+    font-size: 0.8rem;
+    color: rgba(245,242,236,0.55);
+    padding-left: 0.9rem;
+    position: relative;
+    line-height: 1.4;
+  }
+  .meet-items li::before {
+    content: '›';
+    position: absolute; left: 0;
+    color: var(--gold);
+  }
+
+  /* ── PRÓXIMOS PASSOS ── */
+  .next-steps { display: flex; flex-direction: column; gap: 1rem; max-width: 820px; }
+
+  .next-step {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+    padding: 1.2rem 1.5rem;
+    background: rgba(201,168,76,0.04);
+    border: 1px solid rgba(201,168,76,0.1);
+    border-radius: 2px;
+    transition: background 0.2s, border-color 0.2s;
+  }
+  .next-step:hover { background: rgba(201,168,76,0.08); border-color: rgba(201,168,76,0.3); }
+
+  .ns-num {
+    flex-shrink: 0;
+    width: 40px; height: 40px;
+    background: var(--gold);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--dark);
+  }
+  .ns-text {
+    font-size: 1rem;
+    color: var(--off-white);
+    line-height: 1.5;
+    padding-top: 0.5rem;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--dark);
+    border-top: 1px solid rgba(201,168,76,0.15);
+    padding: 2.5rem 5vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .footer-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    color: var(--gold);
+    font-weight: 700;
+  }
+  .footer-info {
+    font-size: 0.8rem;
+    color: rgba(245,242,236,0.3);
+    text-align: right;
+    line-height: 1.6;
+  }
+
+  /* ── SECTION DIVIDER ── */
+  .section-label {
+    position: absolute;
+    top: 2.2rem; right: 5vw;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(201,168,76,0.3);
+    font-weight: 600;
+  }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .fade-up {
+    opacity: 0;
+    animation: fadeUp 0.7s ease forwards;
+  }
+  .delay-1 { animation-delay: 0.1s; }
+  .delay-2 { animation-delay: 0.22s; }
+  .delay-3 { animation-delay: 0.34s; }
+  .delay-4 { animation-delay: 0.46s; }
+  .delay-5 { animation-delay: 0.58s; }
+
+  /* ── SCROLL INDICATOR ── */
+  .scroll-hint {
+    margin-top: 2.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    color: rgba(245,242,236,0.25);
+    text-transform: uppercase;
+  }
+  .scroll-dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--gold);
+    animation: pulse 2s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%,100% { opacity: 0.3; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.4); }
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    #hero { grid-template-columns: 1fr; }
+    .pillar-grid, .crm-steps, .content-funnel, .cal-grid, .meet-grid { grid-template-columns: 1fr; }
+    .ads-grid, .content-cards, .obj-grid { grid-template-columns: 1fr; }
+    nav { padding: 0 1.2rem; }
+    .nav-links { display: none; }
+    section { padding: 5rem 5vw 3rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">SET92 · Marcos Lima</div>
+  <ul class="nav-links">
+    <li><a href="#marcos">Marcos Lima</a></li>
+    <li><a href="#pilares">Pilares</a></li>
+    <li><a href="#metodologia">Metodologia</a></li>
+    <li><a href="#anuncios">Anúncios</a></li>
+    <li><a href="#crm">CRM</a></li>
+    <li><a href="#conteudo">Conteúdo</a></li>
+    <li><a href="#objecoes">Objeções</a></li>
+    <li><a href="#calendario">Calendário</a></li>
+    <li><a href="#reunioes">Reuniões</a></li>
+  </ul>
+</nav>
+
+<!-- ── HERO ── -->
+<section id="hero">
+  <div class="hero-left fade-up">
+    <div class="hero-badge">📍 Manaus · Amazonas · 2025</div>
+    <h1 class="hero-title">AGÊNCIA<br>SET92</h1>
+    <div class="hero-name">Marcos Lima</div>
+    <div class="hero-role">Referência em Fotografia Premium no Amazonas</div>
+    <p>Proposta estratégica completa de anúncios online, CRM e posicionamento de marca — baseada na metodologia da maior referência em fotografia de família do Brasil.</p>
+    <div class="hero-pills">
+      <span class="pill">Anúncios Meta Ads</span>
+      <span class="pill">CRM Estratégico</span>
+      <span class="pill">Conteúdo Lifestyle</span>
+      <span class="pill">Metodologia Babuska</span>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-dot"></div>
+      Role para explorar a proposta
+    </div>
+  </div>
+
+  <div class="hero-right fade-up delay-2">
+    <div class="hero-stat-card">
+      <div class="num">3 Pilares</div>
+      <div class="label">Anúncios · CRM · Conteúdo — integrados e interdependentes</div>
+    </div>
+    <div class="hero-stat-card">
+      <div class="num">90 Dias</div>
+      <div class="label">Planejamento com reuniões, datas sazonais e calendário editorial</div>
+    </div>
+    <div class="hero-stat-card">
+      <div class="num">6 Reuniões</div>
+      <div class="label">De kick-off ao fechamento de trimestre — com pauta definida</div>
+    </div>
+    <div class="hero-stat-card">
+      <div class="num">100%</div>
+      <div class="label">Metodologia validada — baseada no Método Babuska</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── MARCOS LIMA ── -->
+<section id="marcos" class="light-bg">
+  <div class="section-label">01 / Marcos Lima</div>
+  <div class="eyebrow">O rosto da marca</div>
+  <h2 class="section-title">Marcos Lima</h2>
+  <p class="section-sub">A Referência da Fotografia Premium em Manaus — um nome com bagagem, renome e estilo próprio.</p>
+  <div class="gold-rule"></div>
+
+  <div class="pillar-grid">
+    <div class="pillar-card" style="background:#fff; border:1px solid #e8e4dc;">
+      <div class="pillar-num" style="color:rgba(201,168,76,0.25)">🏆</div>
+      <div class="pillar-title" style="color:var(--dark)">Bagagem & Renome</div>
+      <div class="pillar-sub">Autoridade construída</div>
+      <ul class="pillar-list">
+        <li style="color:var(--gray)">Anos de experiência no mercado local de Manaus</li>
+        <li style="color:var(--gray)">Reconhecido pela qualidade técnica e estilo natural</li>
+        <li style="color:var(--gray)">Portfólio diverso: família, gestantes, bebês, festas</li>
+        <li style="color:var(--gray)">Nome que já gera indicações espontâneas na região</li>
+      </ul>
+    </div>
+    <div class="pillar-card" style="background:#fff; border:1px solid #e8e4dc;">
+      <div class="pillar-num" style="color:rgba(201,168,76,0.25)">📸</div>
+      <div class="pillar-title" style="color:var(--dark)">Estilo Lifestyle</div>
+      <div class="pillar-sub">A linguagem certa</div>
+      <ul class="pillar-list">
+        <li style="color:var(--gray)">Ensaios espontâneos com luz natural e direção leve</li>
+        <li style="color:var(--gray)">Mesma linguagem que transformou a Babuska em referência</li>
+        <li style="color:var(--gray)">Famílias que vivem o momento — não posam para câmera</li>
+        <li style="color:var(--gray)">Entrega emocional: fotos que fazem chorar de saudade</li>
+      </ul>
+    </div>
+    <div class="pillar-card" style="background:#fff; border:1px solid #e8e4dc;">
+      <div class="pillar-num" style="color:rgba(201,168,76,0.25)">🎯</div>
+      <div class="pillar-title" style="color:var(--dark)">Nicho Premium</div>
+      <div class="pillar-sub">Acima da média</div>
+      <ul class="pillar-list">
+        <li style="color:var(--gray)">Proposta de valor que justifica preço acima do mercado</li>
+        <li style="color:var(--gray)">Atende famílias que buscam qualidade e experiência</li>
+        <li style="color:var(--gray)">Único em Manaus com metodologia estruturada de negócio</li>
+        <li style="color:var(--gray)">Posicionamento alinhado às maiores referências nacionais</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ── 3 PILARES ── -->
+<section id="pilares" class="dark-bg">
+  <div class="section-label">02 / Entregáveis</div>
+  <div class="eyebrow">O que vamos construir juntos</div>
+  <h2 class="section-title">Os 3 Pilares Estratégicos</h2>
+  <p class="section-sub">Três frentes integradas que trabalham juntas para posicionar Marcos Lima como a referência premium em fotografia de família em Manaus.</p>
+  <div class="gold-rule"></div>
+
+  <div class="pillar-grid">
+    <div class="pillar-card">
+      <div class="pillar-num">01</div>
+      <div class="pillar-title">Anúncios Online</div>
+      <div class="pillar-sub">Tráfego Pago · Meta Ads</div>
+      <ul class="pillar-list">
+        <li>Campanhas no Instagram e Facebook</li>
+        <li>Criativos com ganchos emocionais</li>
+        <li>Segmentação para público premium Manaus</li>
+        <li>A/B test de copies e criativos</li>
+        <li>Relatório mensal de performance</li>
+      </ul>
+    </div>
+    <div class="pillar-card">
+      <div class="pillar-num">02</div>
+      <div class="pillar-title">CRM Estratégico</div>
+      <div class="pillar-sub">Jornada Completa do Cliente</div>
+      <ul class="pillar-list">
+        <li>Fluxo de atendimento mapeado</li>
+        <li>Scripts de resposta e negociação</li>
+        <li>Funil de vendas estruturado</li>
+        <li>Acompanhamento pós-ensaio</li>
+        <li>Pesquisa de satisfação e retenção</li>
+      </ul>
+    </div>
+    <div class="pillar-card">
+      <div class="pillar-num">03</div>
+      <div class="pillar-title">Conteúdo & Posicionamento</div>
+      <div class="pillar-sub">Redes Sociais com Metodologia Babuska</div>
+      <ul class="pillar-list">
+        <li>Calendário editorial mensal</li>
+        <li>Ganchos e copies validados</li>
+        <li>Posicionamento de autoridade</li>
+        <li>Conteúdo de atração e conversão</li>
+        <li>Quebra de objeções em conteúdo</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ── METODOLOGIA ── -->
+<section id="metodologia" class="light-bg">
+  <div class="section-label">03 / Metodologia</div>
+  <div class="eyebrow">Como vamos operar</div>
+  <h2 class="section-title">Metodologia Babuska Aplicada</h2>
+  <p class="section-sub">Os princípios da maior empresa de fotografia de família do Brasil, adaptados para o contexto de Manaus e aplicados à realidade do Marcos Lima.</p>
+  <div class="gold-rule"></div>
+
+  <div class="method-steps">
+    <div class="method-step">
+      <div class="step-num">1</div>
+      <div class="step-body">
+        <div class="step-title">Identidade Sólida</div>
+        <div class="step-desc">Marcos Lima como rosto e autoridade da marca. Conteúdo que transmite seu estilo único, gerando identificação antes da venda. A marca pessoal é o ativo — não o produto.</div>
+      </div>
+    </div>
+    <div class="method-step">
+      <div class="step-num">2</div>
+      <div class="step-body">
+        <div class="step-title">Posicionamento Premium</div>
+        <div class="step-desc">Comunicação direcionada a clientes que valorizam qualidade e experiência. Não competimos por preço — comunicamos valor, emoção e legado. O cliente certo paga sem pechinchar.</div>
+      </div>
+    </div>
+    <div class="method-step">
+      <div class="step-num">3</div>
+      <div class="step-body">
+        <div class="step-title">Jornada do Cliente Mapeada</div>
+        <div class="step-desc">Do primeiro clique ao pós-entrega: fluxo de atendimento documentado, alinhamento de expectativas, questionário de conexão pré-ensaio, pesquisa de satisfação e retenção ativa.</div>
+      </div>
+    </div>
+    <div class="method-step">
+      <div class="step-num">4</div>
+      <div class="step-body">
+        <div class="step-title">Funil Orgânico + Ads Integrado</div>
+        <div class="step-desc">Topo: atração orgânica com ganchos emocionais. Meio: provas sociais e bastidores. Fundo: oferta direta via anúncio e CRM. Os três trabalham em sincronia — nunca isolados.</div>
+      </div>
+    </div>
+    <div class="method-step">
+      <div class="step-num">5</div>
+      <div class="step-body">
+        <div class="step-title">Método V.A.I — Verdade, Autenticidade, Intenção</div>
+        <div class="step-desc">Vendas com empatia e clareza. Scripts de resposta, negociação e fechamento alinhados ao perfil premium. Sem pressão — com intenção genuína de resolver a dor do cliente.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ANÚNCIOS ── -->
+<section id="anuncios" class="darker-bg">
+  <div class="section-label">04 / Anúncios</div>
+  <div class="eyebrow">Meta Ads · Instagram · Facebook</div>
+  <h2 class="section-title">Estratégia de Anúncios</h2>
+  <p class="section-sub">Ganchos emocionais, criativos de prova social e copies de alto impacto — baseados na biblioteca de anúncios validada da Babuska Fotografia.</p>
+  <div class="gold-rule"></div>
+
+  <div class="ads-grid">
+    <div>
+      <div class="ads-col-title">Tipos de Campanha</div>
+      <div class="camp-item">
+        <div class="camp-item-title">🎯 Topo de Funil — Atração</div>
+        <div class="camp-item-desc">Reels patrocinados com gancho emocional forte. Público frio que nunca ouviu falar do Marcos Lima. Objetivo: parar o scroll e gerar curiosidade.</div>
+      </div>
+      <div class="camp-item">
+        <div class="camp-item-title">💬 Meio de Funil — Conexão</div>
+        <div class="camp-item-desc">Prova social com depoimentos reais de clientes. Bastidores do processo e da experiência premium. Público que já interagiu com o perfil.</div>
+      </div>
+      <div class="camp-item">
+        <div class="camp-item-title">🔥 Fundo de Funil — Conversão</div>
+        <div class="camp-item-desc">Oferta direta com urgência (vagas limitadas, datas sazonais). Retargeting de quem visitou o perfil ou clicou nos anúncios anteriores.</div>
+      </div>
+      <div class="camp-item">
+        <div class="camp-item-title">📦 Pacote Âncora Premium</div>
+        <div class="camp-item-desc">Anúncio focado no pacote completo com videoclipe. Destaca a entrega emocional e o valor do produto físico — não o preço.</div>
+      </div>
+    </div>
+
+    <div>
+      <div class="ads-col-title">Ganchos Validados (baseados na Babuska)</div>
+      <div class="hook-item">"Você já pensou que essas fotos vão existir quando seus filhos forem adultos?"</div>
+      <div class="hook-item">"Eu não ia fazer ensaio… até que eu vi as fotos de uma família em casa."</div>
+      <div class="hook-item">"O ensaio não tem cara de ensaio — tem cara de uma tarde em família."</div>
+      <div class="hook-item">"Tem uma foto minha que eu não posto por nada. E não consigo parar de olhar."</div>
+      <div class="hook-item">"Registre agora. Eles não vão ser assim por muito tempo."</div>
+      <div class="hook-item">"Ser mãe é uma aventura. Cada fase é um novo começo — e merece estar registrada."</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CRM ── -->
+<section id="crm" class="light-bg">
+  <div class="section-label">05 / CRM</div>
+  <div class="eyebrow">Do lead ao fã — cada etapa documentada</div>
+  <h2 class="section-title">CRM — Jornada Completa do Cliente</h2>
+  <p class="section-sub">Do primeiro contato ao pós-entrega: fluxo de atendimento documentado, automatizado e personalizado para o público premium de Manaus.</p>
+  <div class="gold-rule"></div>
+
+  <div class="crm-steps">
+    <div class="crm-card">
+      <div class="crm-card-header">01 · Lead Entra</div>
+      <div class="crm-card-body">
+        <p>Via anúncio ou indicação. Primeira resposta em até 2h com script de boas-vindas personalizado. Triagem do tipo de ensaio e data de interesse.</p>
+      </div>
+    </div>
+    <div class="crm-card">
+      <div class="crm-card-header">02 · Nutrição</div>
+      <div class="crm-card-body">
+        <p>Envio de portfólio selecionado, depoimentos e proposta visual. Segmentação por tipo de ensaio e data desejada. Construção de confiança.</p>
+      </div>
+    </div>
+    <div class="crm-card">
+      <div class="crm-card-header">03 · Venda</div>
+      <div class="crm-card-body">
+        <p>Apresentação de pacotes com o Método V.A.I. Sem pressão — com clareza de valor. Scripts para lidar com objeções de preço e timing.</p>
+      </div>
+    </div>
+    <div class="crm-card" style="margin-top:1.2rem">
+      <div class="crm-card-header" style="background:#B8973B">04 · Pré-Ensaio</div>
+      <div class="crm-card-body">
+        <p>Questionário de conexão, alinhamento de expectativas, orientações de roupa e escolha do local. Preparação emocional do cliente para o dia.</p>
+      </div>
+    </div>
+    <div class="crm-card" style="margin-top:1.2rem">
+      <div class="crm-card-header" style="background:#987519">05 · Ensaio</div>
+      <div class="crm-card-body">
+        <p>Experiência premium ao vivo. Direção natural e espontânea — a família vive o momento, o Marcos registra. Checklist de cenas e dinâmicas validadas.</p>
+      </div>
+    </div>
+    <div class="crm-card" style="margin-top:1.2rem">
+      <div class="crm-card-header" style="background:#886408; color:var(--off-white)">06 · Entrega & Retenção</div>
+      <div class="crm-card-body">
+        <p>Entrega no prazo + pesquisa de satisfação + convite para indicar ou retornar. CRM de pós-venda ativo para manutenção do relacionamento.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTEÚDO ── -->
+<section id="conteudo" class="dark-bg">
+  <div class="section-label">06 / Conteúdo</div>
+  <div class="eyebrow">Funil editorial integrado</div>
+  <h2 class="section-title">Estratégia de Conteúdo</h2>
+  <p class="section-sub">Funil de conteúdo completo com metodologia Babuska — orgânico e pago trabalhando em sincronia.</p>
+  <div class="gold-rule"></div>
+
+  <div class="content-funnel" style="margin-bottom:3rem">
+    <div class="funnel-col">
+      <div class="funnel-header topo">🔝 Topo — Atração</div>
+      <div class="funnel-item">Reels de bastidores do ensaio</div>
+      <div class="funnel-item">Antes/depois da edição</div>
+      <div class="funnel-item">"Por que contratar um fotógrafo profissional?"</div>
+      <div class="funnel-item">Dicas de roupa para o ensaio</div>
+      <div class="funnel-item">Frases sobre memória e família</div>
+      <div class="funnel-item">Ensaio em casa: naturalidade e leveza</div>
+    </div>
+    <div class="funnel-col">
+      <div class="funnel-header meio">🎯 Meio — Conexão</div>
+      <div class="funnel-item">Depoimento em vídeo de cliente</div>
+      <div class="funnel-item">Carrossel: "Como é um ensaio com Marcos"</div>
+      <div class="funnel-item">Bastidores da direção espontânea</div>
+      <div class="funnel-item">Álbum impresso: o produto premium</div>
+      <div class="funnel-item">"Uma tarde que virou memória" — storytelling</div>
+      <div class="funnel-item">Processo de entrega e prazo</div>
+    </div>
+    <div class="funnel-col">
+      <div class="funnel-header fundo">💰 Fundo — Conversão</div>
+      <div class="funnel-item">CTA direto para orçamento via DM</div>
+      <div class="funnel-item">Agenda do mês (vagas disponíveis)</div>
+      <div class="funnel-item">Pacote em destaque com entrega inclusa</div>
+      <div class="funnel-item">Comparativo: celular vs. profissional</div>
+      <div class="funnel-item">Urgência: "últimas vagas de julho"</div>
+      <div class="funnel-item">FAQs em stories — objeções respondidas</div>
+    </div>
+  </div>
+
+  <div class="eyebrow" style="margin-bottom:1rem">Sugestões Detalhadas por Formato</div>
+
+  <div class="content-cards">
+    <div class="content-card">
+      <span class="cc-format">Reel · 30–60s</span>
+      <div class="cc-title">"O momento que não volta mais"</div>
+      <div class="cc-hook">Gancho: bebê sorrindo — voz over emocional da mãe narrando a fase.</div>
+      <div class="cc-cta">"Quanto tempo faz que você não tira foto da sua família?"</div>
+    </div>
+    <div class="content-card">
+      <span class="cc-format">Carrossel · 6–8 slides</span>
+      <div class="cc-title">"5 motivos para fazer ensaio em casa"</div>
+      <div class="cc-hook">Slide 1: afirmação impactante. Slides 2–5: cada razão com foto. Último: CTA.</div>
+      <div class="cc-cta">"Salva esse post e manda para quem deveria fazer isso!"</div>
+    </div>
+    <div class="content-card">
+      <span class="cc-format">Stories · 7–10 stickers</span>
+      <div class="cc-title">"Você faria ensaio com seus filhos?" — enquete</div>
+      <div class="cc-hook">Quem vota SIM recebe mensagem automática no DM com oferta personalizada.</div>
+      <div class="cc-cta">DM automático: "Oi! Vi que você toparia — deixa eu te contar mais..."</div>
+    </div>
+    <div class="content-card">
+      <span class="cc-format">Post Estático</span>
+      <div class="cc-title">Depoimento de cliente em formato citação</div>
+      <div class="cc-hook">Frase impactante do cliente em tipografia elegante, foto de fundo suave e atmosférica.</div>
+      <div class="cc-cta">"Que família vai ser a próxima a ter esse sentimento?"</div>
+    </div>
+    <div class="content-card">
+      <span class="cc-format">Reel Educativo</span>
+      <div class="cc-title">"Como é um ensaio com Marcos Lima de perto a perto"</div>
+      <div class="cc-hook">Bastidores reais + narração explicando o processo de direção natural e espontânea.</div>
+      <div class="cc-cta">"Agenda aberta para julho — link na bio"</div>
+    </div>
+    <div class="content-card">
+      <span class="cc-format">Vídeo Longo · 1–3min</span>
+      <div class="cc-title">Marcos fala direto para a câmera — autoridade</div>
+      <div class="cc-hook">"Por que eu acredito que fotografia de família é o presente mais valioso que você pode dar."</div>
+      <div class="cc-cta">"Me manda mensagem — vamos conversar sobre a história da sua família"</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── QUEBRA DE OBJEÇÕES ── -->
+<section id="objecoes" class="darker-bg">
+  <div class="section-label">07 / Quebra de Objeções</div>
+  <div class="eyebrow">Conteúdo que vende antes da venda</div>
+  <h2 class="section-title">Quebra de Objeções</h2>
+  <p class="section-sub">As objeções mais comuns do público de fotografia premium — e como transformá-las em conteúdo que converte antes mesmo do cliente entrar em contato.</p>
+  <div class="gold-rule"></div>
+
+  <div class="objections-intro">
+    <p><strong>Por que criar conteúdo de quebra de objeções?</strong> A maioria dos clientes não entra em contato porque acredita que é caro demais, que não precisa, que vai ficar desconfortável, ou que "qualquer hora" — e essa hesitação nunca é dita abertamente. Conteúdo estratégico de objeções responde a essas dúvidas de forma orgânica, antes da venda acontecer, reduzindo a fricção e aumentando a qualidade dos leads.</p>
+  </div>
+
+  <div class="obj-grid">
+
+    <!-- OBJEÇÃO 1 -->
+    <div class="obj-card">
+      <div class="obj-question">
+        <div class="obj-q-icon">?</div>
+        "É muito caro. Não tenho esse dinheiro agora."
+      </div>
+      <div class="obj-answer">
+        <div class="obj-format-badge">Carrossel + Reel</div>
+        <p>A objeção de preço raramente é sobre dinheiro — é sobre percepção de valor. O conteúdo deve mostrar o que está incluso na experiência, o que o cliente recebe além das fotos (o produto físico, a emoção, a memória) e quanto vale aquele momento daqui a 10 anos.</p>
+        <p>Compare discretamente o preço com outros gastos cotidianos do mesmo público: uma viagem de fim de semana, uma festa de aniversário, um vestido de festa. O ensaio custa menos — e dura a vida toda.</p>
+        <div class="obj-hook-line">"Você gastaria R$800 em uma festa que passa em 4 horas. Esse ensaio vai existir para sempre."</div>
+        <div class="obj-hook-line">"Parcelamos. Porque a memória da sua família não deve esperar."</div>
+        <div class="obj-cta-line">CTA: "Manda 'valor' no DM — te mando os pacotes disponíveis."</div>
+      </div>
+    </div>
+
+    <!-- OBJEÇÃO 2 -->
+    <div class="obj-card">
+      <div class="obj-question">
+        <div class="obj-q-icon">?</div>
+        "Minhas crianças não ficam paradas. Não vai dar certo."
+      </div>
+      <div class="obj-answer">
+        <div class="obj-format-badge">Reel de Bastidores</div>
+        <p>Esse é o medo número 1 das mães. O conteúdo deve mostrar a realidade de um ensaio com crianças — caos, risadas, choro, correria — e como isso vira arte. O Marcos não tira foto de poses: ele captura o que já está acontecendo.</p>
+        <p>Um Reel curto mostrando bastidores reais (criança fugindo, jogando comida, chorando) seguido das fotos resultantes é um dos conteúdos de maior conversão nesse nicho.</p>
+        <div class="obj-hook-line">"Aqui a bagunça é bem-vinda. Porque as melhores fotos são as que parecem que a câmera não estava lá."</div>
+        <div class="obj-hook-line">"Você não precisa controlar nada. Essa é a minha parte."</div>
+        <div class="obj-cta-line">CTA: "Manda mensagem e me conta a idade dos seus filhos — já tenho a estratégia perfeita."</div>
+      </div>
+    </div>
+
+    <!-- OBJEÇÃO 3 -->
+    <div class="obj-card">
+      <div class="obj-question">
+        <div class="obj-q-icon">?</div>
+        "Não me sinto fotogênica. Vou ficar estranha nas fotos."
+      </div>
+      <div class="obj-answer">
+        <div class="obj-format-badge">Depoimento + Carrossel</div>
+        <p>Insegurança com o próprio corpo ou câmera é a objeção mais emocional e a mais silenciosa — raramente é dita. Conteúdo com depoimentos de clientes que tinham esse mesmo medo (e ficaram apaixonadas com o resultado) quebra essa barreira melhor do que qualquer argumento racional.</p>
+        <p>Antes/depois não de edição, mas de autoestima: mostrar mulheres comuns — não modelos — que se viram bonitas pela primeira vez em fotos. O posicionamento do Marcos como alguém que "faz você se sentir em casa" é o antídoto perfeito.</p>
+        <div class="obj-hook-line">"Eu nunca gostei de fotos. E agora não consigo parar de olhar para essa." — depoimento real</div>
+        <div class="obj-hook-line">"Meu trabalho não é te fotografar. É te fazer esquecer que tem uma câmera na sala."</div>
+        <div class="obj-cta-line">CTA: "Me conta no DM o seu maior medo — posso te mostrar um caso parecido com o seu."</div>
+      </div>
+    </div>
+
+    <!-- OBJEÇÃO 4 -->
+    <div class="obj-card">
+      <div class="obj-question">
+        <div class="obj-q-icon">?</div>
+        "Vou deixar para depois. Agora não é o momento certo."
+      </div>
+      <div class="obj-answer">
+        <div class="obj-format-badge">Reel Emocional + Story</div>
+        <p>O "depois" é a maior inimiga do negócio de fotografia de família. O conteúdo deve criar urgência emocional — não urgência de venda. Mostrar como as crianças crescem rápido, como os momentos passam sem deixar registro, como o corpo gestante desaparece em semanas.</p>
+        <p>Stories com enquetes "Quantos anos seu filho tinha na última foto profissional?" criam autoconsciência no público. O Marcos responde individualmente às respostas — transformando engajamento em conversa de venda.</p>
+        <div class="obj-hook-line">"Registre agora. Eles não vão ser assim por muito tempo."</div>
+        <div class="obj-hook-line">"A versão de hoje da sua família não vai existir amanhã."</div>
+        <div class="obj-cta-line">CTA: "Agenda de julho abrindo agora — vagas limitadas. DM para garantir a sua."</div>
+      </div>
+    </div>
+
+    <!-- OBJEÇÃO 5 -->
+    <div class="obj-card">
+      <div class="obj-question">
+        <div class="obj-q-icon">?</div>
+        "Não sei o que vestir / como me preparar."
+      </div>
+      <div class="obj-answer">
+        <div class="obj-format-badge">Carrossel Educativo</div>
+        <p>Essa objeção prática paralisa muitas famílias antes mesmo de mandar mensagem. Um carrossel com guia de roupas, paletas de cores por estação, dicas de combinações família e o que evitar resolve completamente essa barreira — e ainda gera muito salvamento e compartilhamento.</p>
+        <p>Acrescentar ao conteúdo: "Depois de fechar o ensaio, você recebe nosso guia completo de preparação." Transforma o conteúdo em reforço do diferencial de serviço.</p>
+        <div class="obj-hook-line">"Você não precisa se preocupar com nada. Depois de fechar, te mando um guia completo de como se preparar."</div>
+        <div class="obj-hook-line">"A roupa certa não é a mais bonita — é a que faz você se sentir você."</div>
+        <div class="obj-cta-line">CTA: "Salva esse post e manda para o grupo da família. Vocês vão usar isso."</div>
+      </div>
+    </div>
+
+    <!-- OBJEÇÃO 6 -->
+    <div class="obj-card">
+      <div class="obj-question">
+        <div class="obj-q-icon">?</div>
+        "Prefiro contratar alguém mais barato."
+      </div>
+      <div class="obj-answer">
+        <div class="obj-format-badge">Post Comparativo + Story</div>
+        <p>Nunca responda essa objeção atacando o concorrente. A estratégia correta é educação: mostrar a diferença entre uma foto e uma experiência, entre uma entrega digital e um álbum premium que dura décadas, entre um profissional que fotografa e um que dirige o ensaio.</p>
+        <p>Um carrossel mostrando o que está incluso em uma entrega completa (quantidade de fotos, edição, álbum físico, videoclipe, prazo, suporte) reposiciona o preço como um investimento, não um custo. O cliente barato nunca será o cliente certo — e o conteúdo deve ajudar a fazer esse filtro.</p>
+        <div class="obj-hook-line">"Você pode encontrar fotógrafo mais barato. Mas você não vai encontrar essa experiência."</div>
+        <div class="obj-hook-line">"Foto qualquer um tira. Memória é coisa diferente."</div>
+        <div class="obj-cta-line">CTA: "Me manda 'quero saber mais' e te mostro tudo o que está incluso."</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── CALENDÁRIO SAZONAL ── -->
+<section id="calendario" class="light-bg">
+  <div class="section-label">08 / Calendário Sazonal</div>
+  <div class="eyebrow">Jun · Jul · Ago 2025</div>
+  <h2 class="section-title">Calendário Sazonal</h2>
+  <p class="section-sub">Datas estratégicas para campanhas, ativações de conteúdo e ações especiais nos próximos 3 meses em Manaus.</p>
+  <div class="gold-rule"></div>
+
+  <div class="cal-grid">
+    <div class="cal-month">
+      <div class="cal-month-header junho">JUNHO 2025</div>
+      <div class="cal-date"><span class="date-num">01/06</span>Dia Mundial da Criança — mercado internacional</div>
+      <div class="cal-date"><span class="date-num">05/06</span>Dia do Meio Ambiente — ensaios externos com natureza</div>
+      <div class="cal-date"><span class="date-num">12/06</span>🔥 Dia dos Namorados — ensaios de casal e família</div>
+      <div class="cal-date"><span class="date-num">13/06</span>Santo Antônio — casamentos e celebrações</div>
+      <div class="cal-date"><span class="date-num">15/06</span>Início: campanha "Semana das Famílias"</div>
+      <div class="cal-date"><span class="date-num">21/06</span>Dia Mundial da Música — trilha emocional nos Reels</div>
+    </div>
+    <div class="cal-month">
+      <div class="cal-month-header julho">JULHO 2025</div>
+      <div class="cal-date"><span class="date-num">01/07</span>Férias escolares — família em casa, ensaios internos</div>
+      <div class="cal-date"><span class="date-num">07/07</span>07/07 — data-gatilho viral (numerologia e energia)</div>
+      <div class="cal-date"><span class="date-num">11/07</span>Dia Mundial da Pop. — tema: registre a sua história</div>
+      <div class="cal-date"><span class="date-num">25/07</span>🎭 Festival Folclórico de Manaus — conteúdo local</div>
+      <div class="cal-date"><span class="date-num">26/07</span>Dia dos Avós — ensaio intergeracional (3 gerações)</div>
+      <div class="cal-date"><span class="date-num">31/07</span>"Agosto tá chegando" — preparação Mês do Bebê</div>
+    </div>
+    <div class="cal-month">
+      <div class="cal-month-header agosto">AGOSTO 2025</div>
+      <div class="cal-date"><span class="date-num">01–31</span>🍼 Mês do Bebê / Aleitamento — campanhas temáticas</div>
+      <div class="cal-date"><span class="date-num">06/08</span>🔥 Dia dos Pais — ensaio pai + filho / filha</div>
+      <div class="cal-date"><span class="date-num">11/08</span>Dia do Estudante — reposicionamento de marca</div>
+      <div class="cal-date"><span class="date-num">22/08</span>Dia do Folclore Brasileiro — conteúdo regional</div>
+      <div class="cal-date"><span class="date-num">27/08</span>📸 Dia do Fotógrafo — bastidores e autoridade</div>
+      <div class="cal-date"><span class="date-num">30/08</span>Pré-venda outubro: Dia das Crianças (07/10)</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── REUNIÕES ── -->
+<section id="reunioes" class="dark-bg">
+  <div class="section-label">09 / Reuniões</div>
+  <div class="eyebrow">Alinhamentos estratégicos — 90 dias</div>
+  <h2 class="section-title">Calendário de Reuniões</h2>
+  <p class="section-sub">Seis encontros estratégicos ao longo dos próximos 3 meses — com pauta definida, objetivos claros e ação posterior.</p>
+  <div class="gold-rule"></div>
+
+  <div class="meet-grid">
+    <div class="meet-card">
+      <div class="meet-top"></div>
+      <div class="meet-body">
+        <div class="meet-type">Semana 1 · Junho · Reunião de Abertura</div>
+        <div class="meet-title">🚀 Kick-off Estratégico</div>
+        <div class="meet-week">Abertura do projeto — presencial ou online</div>
+        <ul class="meet-items">
+          <li>Alinhamento de posicionamento e identidade</li>
+          <li>Definição do público-alvo premium Manaus</li>
+          <li>Configuração de CRM e scripts iniciais</li>
+          <li>Aprovação do calendário de conteúdo — Junho</li>
+          <li>Revisão de portfólio e materiais existentes</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="meet-card">
+      <div class="meet-top" style="background:#B8973B"></div>
+      <div class="meet-body">
+        <div class="meet-type">Semana 2 · Junho · Check-in de Campanha</div>
+        <div class="meet-title">📊 Revisão de Lançamento</div>
+        <div class="meet-week">Primeiros resultados dos anúncios em análise</div>
+        <ul class="meet-items">
+          <li>Análise dos primeiros resultados de anúncios</li>
+          <li>Ajuste de criativos e copies em teste</li>
+          <li>Revisão do fluxo de atendimento no CRM</li>
+          <li>Planejamento de conteúdo — Julho</li>
+          <li>Feedback sobre qualidade dos leads</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="meet-card">
+      <div class="meet-top" style="background:#987519"></div>
+      <div class="meet-body">
+        <div class="meet-type">Semana 1 · Julho · Reunião Estratégica</div>
+        <div class="meet-title">📈 Revisão Mensal #1</div>
+        <div class="meet-week">Fechamento de junho — dados e otimizações</div>
+        <ul class="meet-items">
+          <li>Relatório completo de junho (anúncios + CRM)</li>
+          <li>Análise de custo por lead e por fechamento</li>
+          <li>Otimizações baseadas em dados reais</li>
+          <li>Planejamento: férias + Festival Folclórico</li>
+          <li>Definição de metas para julho</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="meet-card">
+      <div class="meet-top"></div>
+      <div class="meet-body">
+        <div class="meet-type">Semana 3 · Julho · Check-in Mensal</div>
+        <div class="meet-title">🎯 Revisão de Meio de Período</div>
+        <div class="meet-week">Performance parcial de julho</div>
+        <ul class="meet-items">
+          <li>Performance de julho (análise parcial)</li>
+          <li>Revisão de conteúdo e engajamento</li>
+          <li>Planejamento agosto: Mês do Bebê + Dia dos Pais</li>
+          <li>Ajustes de segmentação nos anúncios</li>
+          <li>Novos criativos para topo de funil</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="meet-card">
+      <div class="meet-top" style="background:#B8973B"></div>
+      <div class="meet-body">
+        <div class="meet-type">Semana 1 · Agosto · Reunião Estratégica</div>
+        <div class="meet-title">📊 Revisão Mensal #2</div>
+        <div class="meet-week">Fechamento de julho — relatório completo</div>
+        <ul class="meet-items">
+          <li>Relatório completo de julho</li>
+          <li>ROI acumulado e projeção do trimestre</li>
+          <li>Estratégia Dia dos Pais — ação especial</li>
+          <li>Planejamento completo do Mês do Bebê</li>
+          <li>Metas e expectativas para agosto</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="meet-card">
+      <div class="meet-top" style="background:#987519"></div>
+      <div class="meet-body">
+        <div class="meet-type">Semana 4 · Agosto · Reunião de Resultados</div>
+        <div class="meet-title">🏁 Fechamento de Trimestre</div>
+        <div class="meet-week">Resultados dos 90 dias + próximo ciclo</div>
+        <ul class="meet-items">
+          <li>Resultados: leads, fechamentos e receita</li>
+          <li>Crescimento de marca e seguidores</li>
+          <li>O que funcionou e o que otimizar</li>
+          <li>Propostas para o próximo trimestre</li>
+          <li>Pré-planejamento: Dia das Crianças</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PRÓXIMOS PASSOS ── -->
+<section id="proximos" class="dark-bg">
+  <div class="section-label">10 / Próximos Passos</div>
+  <div class="eyebrow">Vamos começar</div>
+  <h2 class="section-title">Próximos Passos</h2>
+  <p class="section-sub">Aprovada a proposta, esses são os primeiros movimentos para colocar a estratégia em marcha.</p>
+  <div class="gold-rule"></div>
+
+  <div class="next-steps">
+    <div class="next-step">
+      <div class="ns-num">1</div>
+      <div class="ns-text">Alinhamento da identidade visual e tom de voz da marca Marcos Lima — base para toda a comunicação.</div>
+    </div>
+    <div class="next-step">
+      <div class="ns-num">2</div>
+      <div class="ns-text">Configuração do CRM e scripts de atendimento no WhatsApp Business — fluxo ativo em até 48h.</div>
+    </div>
+    <div class="next-step">
+      <div class="ns-num">3</div>
+      <div class="ns-text">Criação das primeiras campanhas Meta Ads com testes A/B de ganchos e criativos — campanha no ar em 7 dias.</div>
+    </div>
+    <div class="next-step">
+      <div class="ns-num">4</div>
+      <div class="ns-text">Publicação do calendário de conteúdo de junho com 12 posts mapeados — incluindo objeções e ganchos.</div>
+    </div>
+    <div class="next-step">
+      <div class="ns-num">5</div>
+      <div class="ns-text">Kick-off da Semana 1: reunião estratégica de abertura do projeto — alinhamento total antes de qualquer publicação.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">AGÊNCIA SET92</div>
+  <div class="footer-info">
+    Marcos Lima · Fotografia Premium em Manaus<br>
+    Proposta Estratégica · Jun–Ago 2025
+  </div>
+</footer>
+
+</body>
+</html>
